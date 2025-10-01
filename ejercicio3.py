@@ -1,0 +1,1 @@
+print("Mi nombre es Eduardo Garcia y este es mi primer repositorio en GitHub")
